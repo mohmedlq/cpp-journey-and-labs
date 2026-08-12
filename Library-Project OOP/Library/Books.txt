@@ -1,0 +1,10 @@
+B006|Deep Learning|Ian Goodfellow|Jarir Bookstore|2016
+B007|Clean Architecture|Robert C. Martin|Al-Maktabah Al-Ilmiah|2017
+B008|Refactoring|Martin Fowler|Dar Al-Kutub|2019
+B009|Structure and Interpretation of Computer Programs|Harold Abelson|Al-Maktabah Al-Thaqafiah|2005
+B010|Code Complete|Steve McConnell|Al-Maktabah Al-Arabiah|2004
+B011|Cracking the Coding Interview|Gayle Laakmann McDowell|Jarir Bookstore|2015
+B012|Head First Design Patterns|Eric Freeman|Dar Al-Kutub|2004
+B013|Patterns of Enterprise Application Architecture|Martin Fowler|Al-Maktabah Al-Thaqafiah|2003
+B014|Soft Skills|John Sonmez|Al-Maktabah Al-Ilmiah|2015
+B015|Python Crash Course|Eric Matthes|Al-Maktabah Al-Arabiah|2019

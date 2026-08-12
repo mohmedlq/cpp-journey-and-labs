@@ -1,0 +1,1 @@
+#include "clsbarrowbook.h"

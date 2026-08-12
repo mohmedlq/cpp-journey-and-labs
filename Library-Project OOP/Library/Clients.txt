@@ -1,0 +1,10 @@
+Ahmed|Ali|ahmed.ali@email.com|0501234567|ali.ahmed|pass123
+Mona|Saleh|mona.saleh@email.com|0502345678|mona.s|123456
+Khaled|Nasser|khaled.nasser@email.com|0503456789|khaled_n|abc@789
+Layla|Omar|layla.omar@email.com|0504567890|layla.omar|pass456
+Yousef|Zahran|yousef.zahran@email.com|0505678901|yousefz|passy123
+Sara|Tariq|sara.tariq@email.com|0506789012|s.tariq|saraPass
+Omar|Hasan|omar.hasan@email.com|0507890123|omar_h|hasan789
+Reem|Ali|reem.ali@email.com|0508901234|reem.ali|reem@123
+Nour|Samir|nour.samir@email.com|0509012345|nour.s|123nour
+Tariq|Yasin|tariq.yasin@email.com|0510123456|t.yasin|ty2024
